@@ -1,0 +1,29 @@
+{
+  "name": "scantonomous-demo-node",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Intentionally vulnerable Node app for Scantonomous demos. Do not deploy.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "4.16.0",
+    "body-parser": "1.18.0",
+    "cookie-parser": "1.4.3",
+    "lodash": "4.17.4",
+    "minimist": "1.2.0",
+    "handlebars": "4.0.10",
+    "jsonwebtoken": "8.0.0",
+    "ws": "1.1.0",
+    "node-fetch": "2.6.0",
+    "marked": "0.3.18",
+    "serialize-javascript": "2.1.1",
+    "axios": "0.19.0",
+    "mysql": "2.14.0",
+    "mongoose": "5.0.0",
+    "tar": "4.4.0",
+    "ejs": "2.5.5",
+    "request": "2.81.0"
+  }
+}
